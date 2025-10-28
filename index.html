@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario bros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div onclick="mudar()" class="mascara-formulario"></div>
+    <div class="header">
+        <img src="./img/logo-header.png" alt="logo-mario">
+        <a>Home</a>
+        <a>Nossos Serviços</a>
+        <a>Fale Conosco</a>
+    </div>
+
+    <div class="caixa-mae">
+        <div class="caixa-principal">
+            <img src="./img/logo (1).png" alt="logo-imagem" class="logo-mario">
+            <p>Encanadores Mario & Luigi - Resolvendo o seus Problemas Hidráulicos com Estilo!</p>
+            <p>Você já se encontrou em uma situação de emergênçia com encanamento? vazamentos
+                inesperados,canos entupidos ou torneiras que não param de pingar? Não se preocupe,
+                Porque estamos aqui para salvar o dia!Apresentamos a voçês os encanadores mais famosos
+                do Reino dos Cogumelos-Mario e Luigi!</p>
+            <button onclick="botao()" class="botao-entre-contato">Entre em contato</button>
+        </div>
+
+    </div>
+    <div>
+        <img src="./img/mario (1).png" alt="logo-mario" class="mario-personagem">
+    </div>
+
+    <div class="caixa-video">
+        <video src="./img/video (1).mp4" autoplay muted loop></video>
+        <div class="mascara"></div>
+    </div>
+    <a href="https://wa.me/5563993041666?text=Ol%C3%A1%20estou%20pronto%20para%20ajudar!" class="link-whatsapp">
+        <img src="./img/whatsapp.png" alt="link para o whatsapp">
+    </a>
+
+    <form 
+        class="fale-conosco" 
+        action="https://formcarry.com/s/r76HAfA6AUN"
+        method="POST"
+        enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nome">
+        <input placeholder="Seu telefone" type="tel" name="telefone">
+        <textarea placeholder="Digite o seu problema aqui..." name="dúvidas"></textarea>
+        <button type="submit" class="botao-entre-contato">Pedir Orçamento</button>
+    </form>
+
+
+</body>
+<script src="vida.js"></script>
+
+
+</html>
